@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assingment</title>
+    
+</head>
+<body>
+   <img src="sova.jpg" alt="sova profile" width="100">
+    <h1>Safia Abdirahman</h1>
+    <h3>Web Devloper</h3>
+    <br>
+    <label>I am learning HTML, CSS, Bootstrap, and javascript.
+        <p>I want to build modren and responsive websites</p> 
+        <br>
+        To exploreall my project on my github account you can click here
+        <a href="practice Assingment.html" >click here<source></a>
+    </label>
+    <h3>Skills</h3> 
+    <br>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <LI>Bootstrap</LI>
+        <li>javascript</li>
+    </ol>
+    <h4>Contact me:</h4>
+    <ul>
+        <li>
+            <a href="practice Assingment.html">facebook
+                <li>
+                    LinkedIn
+                </li>
